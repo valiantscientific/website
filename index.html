@@ -8,9 +8,13 @@
     <meta content="Valiant Scientific" property="og:title" />
 
     <link rel="canonical" href="https://www.valiantscientific.com/" />
-    <link href="css/styles.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="css/styles.css" rel="stylesheet">
 
     <title>Valiant Scientific</title>
 
@@ -21,7 +25,7 @@
         data-easing="ease" data-easing2="ease" role="banner" class="nav-bar w-nav">
         <div class="container navigation-container">
             <a href="/" aria-current="page" class="nav-logo w-inline-block w--current">
-                <img src="img/logo_thick.png" loading="lazy" alt="Company Logo" class="nav-logo-image">
+                <img src="img/logo.svg" width="239" height="88" alt="Valiant Scientific" class="nav-logo-image">
             </a>
             <div class="nav-menu-button w-nav-button" aria-label="menu" role="button"
                 tabindex="0" aria-controls="w-nav-overlay-0" aria-haspopup="menu" aria-expanded="false">
@@ -46,27 +50,33 @@
 
     <section class="home-hero">
         <div class="container">
-            <span class="eyebrow">Biomedical &middot; Chemical &middot; Catalytic</span>
-            <h1 class="page-title">Predictive models for transport, reaction and binding</h1>
-            <p class="page-lead">
-                Valiant Scientific builds simulation and scientific machine learning tools for the systems where
-                flow meets chemistry: microfluidic assays, reactors and catalytic surfaces. We turn first-principles
-                physics and your experimental data into models you can design with.
-            </p>
-            <div class="hero-actions">
-                <a href="contact/sales.html" class="btn-vs btn-vs-solid">Discuss your problem</a>
-                <a href="#applications" class="btn-vs">See applications</a>
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-12 col-md-6 col-lg-5">
+                    <span class="eyebrow">Biomedical &middot; Chemical &middot; Catalytic</span>
+                    <h1 class="page-title">Predictive models for transport, reaction and binding</h1>
+                    <p class="page-lead">
+                        Valiant Scientific builds simulation and scientific machine learning tools for the systems where
+                        flow meets chemistry: microfluidic assays, reactors and catalytic surfaces. We turn first-principles
+                        physics and your experimental data into models you can design with.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="contact/sales.html" class="btn-vs btn-vs-solid">Discuss your problem</a>
+                        <a href="#applications" class="btn-vs">See applications</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-7">
+                    <figure class="hero-figure">
+                        <img src="img/microfluidic.jpg" width="1344" height="756"
+                            alt="Interlocking modular glass microfluidic blocks connected by O-ring ports and micro-tubing, progressing left to right through a valve and pump inlet, serpentine mixer, branching gradient generator, droplet T-junction and spiral separator, and an illuminated capture and organ-on-chip chamber.">
+                        <figcaption>
+                            Modular microfluidic architecture linking unit operations&mdash;valving, serpentine mixing,
+                            concentration gradient generation, droplet formation, inertial spiral separation and surface
+                            capture. Modelling each module and its interconnects lets us predict system-level transport,
+                            reaction and binding performance before fabrication.
+                        </figcaption>
+                    </figure>
+                </div>
             </div>
-
-            <figure class="hero-figure">
-                <img src="img/microfluidic.jpg" width="1408" height="768"
-                    alt="Microfluidic slide with a 500 micrometre channel. A fluorescent green binding zone marks where analyte adsorbs to the surface, with a concentration colour bar from 0 to C0 and a handheld reader plotting capture efficiency against Péclet number.">
-                <figcaption>
-                    Analyte transport and surface capture in a 500&nbsp;&micro;m microfluidic channel. Coupling
-                    advection&ndash;diffusion of concentration <i>C</i> with binding kinetics at the wall resolves the
-                    bound surface density &Gamma; and how capture efficiency depends on the P&eacute;clet number.
-                </figcaption>
-            </figure>
         </div>
     </section>
 
