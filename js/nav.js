@@ -37,4 +37,10 @@
             closeMenu();
         }
     });
+
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 991 && btn.classList.contains('w--open')) {
+            closeMenu();
+        }
+    });
 }());
